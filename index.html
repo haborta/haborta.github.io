@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yiwen Liang</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Yiwen Liang, Ph.D. candidate in ECE at The George Washington University. Hardware for AI and AI for hardware.">
+<style>
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-600.woff2) format('woff2')}
+body{margin:0;background:#FFFFFF}
+a{color:#B4532A;text-decoration:none}
+a:hover{color:#8A3D20;text-decoration:underline}
+h1,h2{text-wrap:balance}
+img{pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}
+.bib summary{color:#B4532A;cursor:pointer;list-style:none}
+.bib summary::-webkit-details-marker{display:none}
+.bib summary:hover{color:#8A3D20}
+.bib[open]{flex:1 1 100%}
+.bib pre{margin:8px 0 0;padding:12px 14px;background:#F6F4EF;border:1px solid #E4E1D9;border-radius:8px;font:400 13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#2E3034;white-space:pre-wrap;overflow-wrap:anywhere}
+.bar{position:sticky;top:0;z-index:5;backdrop-filter:saturate(180%) blur(8px)}
+.bar a:hover{color:#17181A;text-decoration:none}
+section{scroll-margin-top:82px}
+.scroll{scrollbar-width:thin;scrollbar-color:#CFCBC0 transparent;overscroll-behavior:contain}
+.scroll:focus-visible{outline:2px solid #B4532A;outline-offset:2px}
+.lang-en .zh,.lang-zh .en{display:none}
+.langbtn{display:inline-flex;align-items:center;gap:0;padding:3px;border:1px solid #E4E1D9;border-radius:999px;background:#FFFFFF;cursor:pointer;font:inherit;font-size:13.5px;line-height:1}
+.langbtn span{padding:7px 12px;border-radius:999px;color:#5C5E62}
+.lang-en .langbtn .l-en,.lang-zh .langbtn .l-zh{background:#17181A;color:#FFFFFF;font-weight:600}
+.langbtn:hover{border-color:#CFCBC0}
+.langbtn:focus-visible{outline:2px solid #B4532A;outline-offset:2px}
+@media (min-width:920px){.side{position:sticky;top:104px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div id="root" class="lang-en" style="background: #FFFFFF; color: #2E3034; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 16.5px; line-height: 1.7; -webkit-font-smoothing: antialiased">
+
+<div class="bar" style="background: rgba(255,255,255,0.92); border-bottom: 1px solid #E4E1D9">
+<nav style="max-width: 1180px; margin: 0 auto; padding: 12px 36px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 30px; font-size: 15px">
+<a href="#about" style="font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 600; color: #17181A; margin-right: 22px"><span class="en">Yiwen Liang</span><span class="zh">梁译文</span></a>
+<a href="#about" style="color: #5C5E62"><span class="en">About</span><span class="zh">关于</span></a>
+<a href="#news" style="color: #5C5E62"><span class="en">News</span><span class="zh">动态</span></a>
+<a href="#publications" style="color: #5C5E62"><span class="en">Publications</span><span class="zh">论文</span></a>
+<a href="#experience" style="color: #5C5E62"><span class="en">Experience</span><span class="zh">经历</span></a>
+<a href="#honors" style="color: #5C5E62"><span class="en">Honors, Service &amp; Talks</span><span class="zh">荣誉、服务与报告</span></a>
+<button type="button" class="langbtn" id="langbtn" aria-label="Switch language / 切换语言" style="margin-left: auto"><span class="l-en">EN</span><span class="l-zh">中文</span></button>
+</nav>
+</div>
+
+<div style="max-width: 1180px; margin: 0 auto; padding: 52px 36px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 44px 72px; align-items: flex-start">
+
+<aside class="side" style="flex: 1 1 230px; max-width: 268px; display: flex; flex-direction: column; gap: 22px">
+<img src="images/portrait.jpg" alt="Yiwen Liang" style="width: 192px; height: 192px; border-radius: 50%; object-fit: cover; display: block; border: 1px solid #E4E1D9">
+<div>
+<h1 style="margin: 0 0 7px; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 31px; line-height: 1.15; letter-spacing: -0.015em; color: #17181A"><span class="en">Yiwen Liang</span><span class="zh">梁译文</span></h1>
+<div style="color: #5C5E62; font-size: 15.5px; line-height: 1.5"><span class="en">Ph.D. candidate, ECE<br>The George Washington University</span><span class="zh">三年级博士生<br>乔治·华盛顿大学 ECE 系</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 11px; padding-top: 20px; border-top: 1px solid #E4E1D9">
+<div style="display: flex; align-items: center; gap: 11px; color: #2E3034; font-size: 15px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 17px"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span class="en">Washington, DC</span><span class="zh">华盛顿特区</span></div>
+<a href="mailto:yiwen.liang@gwu.edu" style="display: flex; align-items: center; gap: 11px; color: #2E3034; font-size: 15px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 17px"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>yiwen.liang@gwu.edu</a>
+<a href="https://scholar.google.com/citations?user=EPsZXPoAAAAJ" style="display: flex; align-items: center; gap: 11px; color: #2E3034; font-size: 15px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 17px"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 3 9 3 12 0v-5"></path></svg>Google Scholar</a>
+<a href="https://www.linkedin.com/in/yiwen-liang-1818a221b/" style="display: flex; align-items: center; gap: 11px; color: #2E3034; font-size: 15px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="#B4532A" style="flex: 0 0 17px"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"></path></svg>LinkedIn</a>
+<a href="#" style="display: flex; align-items: center; gap: 11px; color: #2E3034; font-size: 15px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 17px"><path d="M14 3H6v18h12V7z"></path><path d="M14 3v4h4"></path><path d="M9 13h6M9 17h6"></path></svg><span class="en">CV (PDF)</span><span class="zh">简历 (PDF)</span></a>
+</div>
+</aside>
+
+<main style="flex: 999 1 580px; min-width: 0; display: flex; flex-direction: column; gap: 52px">
+
+<section id="about">
+<h2 id="about-h" style="margin: 0 0 20px; padding-bottom: 10px; border-bottom: 1px solid #E4E1D9; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 25px; line-height: 1.25; color: #17181A; letter-spacing: -0.01em"><span class="en">About me</span><span class="zh">关于我</span></h2>
+<p style="margin: 0 0 14px"><span class="en">I am a third-year Ph.D. candidate in the Department of Electrical and Computer Engineering at The George Washington University, advised by <a href="https://sites.google.com/view/chalvescao">Prof. Weidong Cao</a>.</span><span class="zh">我是梁译文，乔治·华盛顿大学电子与计算机工程系三年级博士生，导师是 <a href="https://sites.google.com/view/chalvescao">Prof. Weidong Cao</a>。</span></p>
+<p style="margin: 0 0 10px"><span class="en">My research interests lie in <strong style="font-weight: 600; color: #17181A">hardware for AI</strong> and <strong style="font-weight: 600; color: #17181A">AI for hardware</strong>, with a focus on:</span><span class="zh">我的研究围绕两件事展开：<strong style="font-weight: 600; color: #17181A">为 AI 做硬件</strong>，以及<strong style="font-weight: 600; color: #17181A">用 AI 做硬件</strong>，具体包括三个方向：</span></p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px">
+<li><span class="en"><strong style="font-weight: 600; color: #17181A">Energy-efficient computing.</strong> Emerging devices and computing paradigms, such as compute-in-memory and in-sensor computing, that cut the energy and data-movement costs of AI systems.</span><span class="zh"><strong style="font-weight: 600; color: #17181A">高能效计算：</strong>借助存内计算、感内计算等新兴器件与计算范式，降低 AI 系统的能耗和数据搬运开销。</span></li>
+<li><span class="en"><strong style="font-weight: 600; color: #17181A">Intelligent sensing and efficient physical AI.</strong> Sensor–AI co-design for embodied models such as vision-language-action (VLA) and world action models.</span><span class="zh"><strong style="font-weight: 600; color: #17181A">智能感知与高效物理 AI：</strong>传感器与 AI 模型协同设计，面向 VLA、世界动作模型等具身智能模型。</span></li>
+<li><span class="en"><strong style="font-weight: 600; color: #17181A">AI for electronic design automation.</strong> Trustworthy, locally deployable LLMs and agentic AI for automated chip design.</span><span class="zh"><strong style="font-weight: 600; color: #17181A">AI for EDA：</strong>可信、可本地部署的大模型，以及用于芯片设计自动化的智能体。</span></li>
+</ul>
+
+<h3 style="margin: 26px 0 10px; font-size: 17.5px; font-weight: 600; color: #17181A"><span class="en">Beyond Computing</span><span class="zh">计算之外</span></h3>
+<p style="margin: 0 0 14px"><span class="en">I believe the next frontier of AI lies in its ability to <strong style="font-weight: 600; color: #17181A">explore, understand, and shape the physical world</strong>. I am currently building agents to analyze sequencing data for cancer research and exploring robotic automation for wet-lab experiments. My long-term vision is to build intelligent systems that can efficiently perceive the physical world, reason about it, act upon it, and ultimately discover new knowledge through interaction and experimentation.</span><span class="zh">我相信，AI 的下一个前沿是<strong style="font-weight: 600; color: #17181A">探索、理解并改变物理世界</strong>。目前我在搭建用于癌症测序数据分析的智能体，同时探索用机器人实现湿实验自动化。我的长期目标，是让智能系统能够高效地感知和理解物理世界并付诸行动，最终在与真实世界的交互和实验中发现新知识。</span></p>
+<p style="margin: 0"><span class="en">I am <strong style="font-weight: 600; color: #17181A">actively seeking research collaborations and Summer 2027 internship opportunities</strong>. Please feel free to reach out at <a href="mailto:yiwen.liang@gwu.edu">yiwen.liang@gwu.edu</a>.</span><span class="zh">我正在<strong style="font-weight: 600; color: #17181A">寻找科研合作与 2027 年暑期实习机会</strong>，欢迎来信：<a href="mailto:yiwen.liang@gwu.edu">yiwen.liang@gwu.edu</a>。</span></p>
+</section>
+
+<section id="news">
+<h2 id="news-h" style="margin: 0 0 20px; padding-bottom: 10px; border-bottom: 1px solid #E4E1D9; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 25px; line-height: 1.25; color: #17181A; letter-spacing: -0.01em"><span class="en">News</span><span class="zh">动态</span></h2>
+<div class="scroll" tabindex="0" role="region" aria-label="News" style="display: flex; flex-direction: column; max-height: 372px; overflow-y: auto; padding: 6px 18px 6px 20px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.12</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One regular paper accepted by <strong style="font-weight: 600; color: #17181A">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</strong>.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">IEEE TCAD</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.12</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">Our VisionBridge project received a <strong style="font-weight: 600; color: #17181A">Technology Maturation Award</strong> from the GW Technology Commercialization Office (PI: Prof. Weidong Cao).</span><span class="zh">VisionBridge 项目获 GWU 技术商业化办公室 <strong style="font-weight: 600; color: #17181A">Technology Maturation Award</strong> 资助（PI：Prof. Weidong Cao）。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.12</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One regular paper accepted by the <strong style="font-weight: 600; color: #17181A">AAAI Conference on Artificial Intelligence (AAAI) 2027</strong>.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">AAAI 2027</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.11</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One regular paper accepted by the <strong style="font-weight: 600; color: #17181A">Design, Automation and Test in Europe Conference (DATE) 2027</strong>.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">DATE 2027</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.06</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One paper accepted by the <strong style="font-weight: 600; color: #17181A">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026</strong>. Thanks to our collaborators Dr. Yuxiang Peng from the University of Delaware and Prof. Chuchu Chen from MAE at GWU.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">IROS 2026</strong> 录用。感谢合作者 Dr. Yuxiang Peng（特拉华大学）与 Prof. Chuchu Chen（GWU 机械与航空航天工程系）。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.04</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">Will present a poster at the <strong style="font-weight: 600; color: #17181A">On-Sensor Vision workshop at CVPR 2026</strong>. See you in Denver!</span><span class="zh">将在 <strong style="font-weight: 600; color: #17181A">CVPR 2026 On-Sensor Vision Workshop</strong> 展示 poster，丹佛见！</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2026.03</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">Will present a poster at the <strong style="font-weight: 600; color: #17181A">VisArch workshop at ASPLOS 2026</strong>. See you in Pittsburgh!</span><span class="zh">将在 <strong style="font-weight: 600; color: #17181A">ASPLOS 2026 VisArch Workshop</strong> 展示 poster，匹兹堡见！</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2025.11</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One regular paper accepted by the <strong style="font-weight: 600; color: #17181A">Design, Automation and Test in Europe Conference (DATE) 2026</strong>.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">DATE 2026</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2025.05</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">Two regular papers accepted by <strong style="font-weight: 600; color: #17181A">IEEE/ACM ISLPED 2025</strong>.</span><span class="zh">两篇论文被 <strong style="font-weight: 600; color: #17181A">ISLPED 2025</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2025.03</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One late breaking results paper accepted by <strong style="font-weight: 600; color: #17181A">DAC 2025</strong>.</span><span class="zh">一篇 Late Breaking Results 论文被 <strong style="font-weight: 600; color: #17181A">DAC 2025</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2025.01</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">One paper accepted by the <strong style="font-weight: 600; color: #17181A">IEEE International Symposium on Circuits and Systems (ISCAS) 2025</strong>.</span><span class="zh">一篇论文被 <strong style="font-weight: 600; color: #17181A">ISCAS 2025</strong> 录用。</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 9px 0"><div style="flex: 0 0 76px; color: #2E3034; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2024.06</div><div style="flex: 1 1 320px; min-width: 0"><span class="en">Selected as an <strong style="font-weight: 600; color: #17181A">A. Richard Newton Young Student Fellow</strong> at the Design Automation Conference (DAC) 2024.</span><span class="zh">入选 <strong style="font-weight: 600; color: #17181A">DAC 2024 A. Richard Newton Young Student Fellow</strong>。</span></div></div>
+</div>
+</section>
+
+<section id="publications">
+<h2 id="publications-h" style="margin: 0 0 20px; padding-bottom: 10px; border-bottom: 1px solid #E4E1D9; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 25px; line-height: 1.25; color: #17181A; letter-spacing: -0.01em"><span class="en">Publications</span><span class="zh">论文</span></h2>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/tcad26.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">TCAD 2026</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">Addition is Most You Need Plus: Accelerating Floating-Point Compute-in-Memory through Analog-Dominant Mantissa Multiplication</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Zhiqiang Yi, Xin Xin, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</strong>, 2026<span class="en"></span><span class="zh"></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/document/11845739" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@ARTICLE{11845739,
+  author={Liang, Yiwen and Yi, Zhiqiang and Xin, Xin and Cao, Weidong},
+  journal={IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems},
+  title={Addition is Most You Need Plus: Accelerating Floating-Point Compute-in-Memory through Analog-Dominant Mantissa Multiplication},
+  year={2026},
+  pages={1-1},
+  doi={10.1109/TCAD.2026.3764380}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/aaai27.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">AAAI 2027</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">TrustRTL: Trustworthy RTL Code Generation through Domain-Specific LLM Unlearning</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Qiufeng Li, Shikai Wang, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">AAAI Conference on Artificial Intelligence (AAAI)</strong>, 2027<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 13.2%</span><span class="zh">录用率：13.2%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="#" style="color: #B4532A">Paper</a><a href="#" style="color: #B4532A">BibTeX</a></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/date27.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">DATE 2027</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">OpticSense: Optical Compressive Encoding for Efficient Visual Sensing</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Design, Automation and Test in Europe Conference (DATE)</strong>, 2027<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 22.4%</span><span class="zh">录用率：22.4%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="#" style="color: #B4532A">Paper</a><a href="#" style="color: #B4532A">BibTeX</a></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/iros26.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">IROS 2026</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">ORBCam: Toward Ultra-Low-Power Quantized VIO via In-Sensor ORB Feature Processing</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Yuxiang Peng, Guoquan Huang, Weidong Cao, Chuchu Chen</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</strong>, 2026<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 36%</span><span class="zh">录用率：36%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/abstract/document/11776292" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@INPROCEEDINGS{11776292,
+  author={Liang, Yiwen and Peng, Yuxiang and Huang, Guoquan and Cao, Weidong and Chen, Chuchu},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  title={ORBCam: Toward Ultra-Low-Power Quantized VIO via In-Sensor ORB Feature Processing},
+  year={2026},
+  pages={1777-1784},
+  doi={10.1109/IROS61738.2026.11776292}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/date26.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">DATE 2026</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Qiufeng Li, Shikai Wang, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Design, Automation and Test in Europe Conference (DATE)</strong>, 2026<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 25%</span><span class="zh">录用率：25%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://arxiv.org/abs/2512.05341" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@article{liang2025forgetting,
+  title={When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation},
+  author={Liang, Yiwen and Li, Qiufeng and Wang, Shikai and Cao, Weidong},
+  journal={arXiv preprint arXiv:2512.05341},
+  year={2025}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/lorasense25.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">ISLPED 2025</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">LoRASensE: Learnable Low-Rank Acquisition in Sensors for Efficient Edge Machine Vision</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Zhiqiang Yi, Tianrui Ma, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)</strong>, 2025<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 24%</span><span class="zh">录用率：24%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/abstract/document/11261700" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@INPROCEEDINGS{11261700,
+  author={Liang, Yiwen and Yi, Zhiqiang and Ma, Tianrui and Cao, Weidong},
+  booktitle={2025 IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)},
+  title={LoRASensE: Learnable Low-Rank Acquisition in Sensors for Efficient Edge Machine Vision},
+  year={2025},
+  pages={1-7},
+  doi={10.1109/ISLPED65674.2025.11261700}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/unicorn25.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">ISLPED 2025</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">Unicorn-CIM: Uncovering the Vulnerability and Improving the Resilience of High-Precision Compute-in-Memory</h3>
+<div style="font-size: 15.5px; color: #2E3034">Qiufeng Li, <strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)</strong>, 2025<span class="en"></span><span class="zh"></span><div style="color: #5C5E62"><span class="en">Acceptance rate: 24%</span><span class="zh">录用率：24%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/abstract/document/11261808" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@INPROCEEDINGS{11261808,
+  author={Li, Qiufeng and Liang, Yiwen and Cao, Weidong},
+  booktitle={2025 IEEE/ACM International Symposium on Low Power Electronics and Design (ISLPED)},
+  title={Unicorn-CIM: Unconvering the Vulnerability and Improving the Resilience of High-Precision Compute-in-Memory},
+  year={2025},
+  pages={1-7},
+  doi={10.1109/ISLPED65674.2025.11261808}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/dac25.png" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">DAC 2025</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">Less Sense Makes More Sense: In-Sensor Compressive Learning for Efficient Machine Vision</h3>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE/ACM Design Automation Conference (DAC)</strong>, 2025<span class="en">, Late Breaking Results</span><span class="zh">，Late Breaking Results</span><div style="color: #5C5E62"><span class="en">Acceptance rate: 22.4%</span><span class="zh">录用率：22.4%</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/abstract/document/11132931" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@INPROCEEDINGS{11132931,
+  author={Liang, Yiwen and Cao, Weidong},
+  booktitle={2025 62nd ACM/IEEE Design Automation Conference (DAC)},
+  title={Late Breaking Results: Less Sense Makes More Sense: In-Sensor Compressive Learning for Efficient Machine Vision},
+  year={2025},
+  pages={1-2},
+  doi={10.1109/DAC63849.2025.11132931}
+}</pre></details></div>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 18px 20px; margin-bottom: 14px; border: 1px solid #E4E1D9; border-radius: 12px; background: #FFFFFF">
+<div style="position: relative; flex: 0 0 230px; width: 230px">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #FFFFFF; border: 1px solid #E4E1D9; border-radius: 8px; box-sizing: border-box; overflow: hidden"><img src="images/iscas25.png" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<span style="position: absolute; top: 10px; left: -1px; padding: 2px 10px; background: #00369F; color: #FFFFFF; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; border-radius: 0 5px 5px 0">ISCAS 2025</span>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<h3 style="margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.4; color: #17181A">A Hybrid-Domain Floating-Point Compute-in-Memory Architecture for Efficient Acceleration of High-Precision Deep Neural Networks</h3>
+<div style="font-size: 15.5px; color: #2E3034">Zhiqiang Yi, <strong style="font-weight: 600; color: #17181A">Yiwen Liang</strong>, Weidong Cao</div>
+<div style="font-size: 15.5px; color: #2E3034"><strong style="font-weight: 600; color: #17181A">IEEE International Symposium on Circuits and Systems (ISCAS)</strong>, 2025<span class="en"></span><span class="zh"></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; padding-top: 3px"><a href="https://ieeexplore.ieee.org/abstract/document/11044290" target="_blank" rel="noopener" style="color: #B4532A">Paper</a><details class="bib"><summary>BibTeX</summary><pre>@INPROCEEDINGS{11044290,
+  author={Yi, Zhiqiang and Liang, Yiwen and Cao, Weidong},
+  booktitle={2025 IEEE International Symposium on Circuits and Systems (ISCAS)},
+  title={A Hybrid-Domain Floating-Point Compute-In-Memory Architecture for Efficient Acceleration of High-Precision Deep Neural Networks},
+  year={2025},
+  pages={1-5},
+  doi={10.1109/ISCAS56072.2025.11044290}
+}</pre></details></div>
+</div>
+</article>
+</section>
+
+<section id="experience">
+<h2 id="experience-h" style="margin: 0 0 20px; padding-bottom: 10px; border-bottom: 1px solid #E4E1D9; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 25px; line-height: 1.25; color: #17181A; letter-spacing: -0.01em"><span class="en">Experience</span><span class="zh">经历</span></h2>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px"><span class="en">2024.01 – now</span><span class="zh">2024.01 – 至今</span></div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">Graduate Research Assistant</strong>, ECE, The George Washington University</span><span class="zh"><strong style="font-weight: 600; color: #17181A">博士生研究助理</strong>，乔治·华盛顿大学 ECE 系</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2023.06 – 2023.11</div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">Machine Learning Engineer</strong>, Ursa Tech, California</span><span class="zh"><strong style="font-weight: 600; color: #17181A">机器学习工程师</strong>，Ursa Tech（加州）</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2021.09 – 2023.05</div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">M.S. in ECE</strong>, New York University</span><span class="zh"><strong style="font-weight: 600; color: #17181A">硕士</strong>，电子与计算机工程，纽约大学</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2020.08 – 2021.05</div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">Research Assistant</strong>, Shenzhen Institute of AI and Robotics for Society (AIRS)</span><span class="zh"><strong style="font-weight: 600; color: #17181A">研究助理</strong>，深圳市人工智能与机器人研究院（AIRS）</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2019.06 – 2019.08</div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">Research Assistant</strong>, Department of Automation, Tsinghua University</span><span class="zh"><strong style="font-weight: 600; color: #17181A">研究助理</strong>，清华大学自动化系</span></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 156px; color: #2E3034; font-weight: 400; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px">2016.09 – 2020.06</div><div style="flex: 1 1 320px; min-width: 0"><span class="en"><strong style="font-weight: 600; color: #17181A">B.Eng. in Computer Science</strong>, Northeast Forestry University</span><span class="zh"><strong style="font-weight: 600; color: #17181A">本科</strong>，计算机科学，东北林业大学</span></div></div>
+</div>
+</section>
+
+<section id="honors">
+<h2 id="honors-h" style="margin: 0 0 20px; padding-bottom: 10px; border-bottom: 1px solid #E4E1D9; font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif; font-weight: 600; font-size: 25px; line-height: 1.25; color: #17181A; letter-spacing: -0.01em"><span class="en">Honors, Service &amp; Talks</span><span class="zh">荣誉、服务与报告</span></h2>
+<div style="display: flex; flex-direction: column">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 100px; color: #17181A; font-weight: 600; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px"><span class="en">Award</span><span class="zh">获奖</span></div><div style="flex: 1 1 320px; min-width: 0">A. Richard Newton Young Student Fellow, DAC 2024</div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 100px; color: #17181A; font-weight: 600; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px"><span class="en">Reviewer</span><span class="zh">审稿</span></div><div style="flex: 1 1 320px; min-width: 0">ICCAD, DATE, AAAI, ICRA (2026)</div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 8px 0"><div style="flex: 0 0 100px; color: #17181A; font-weight: 600; font-size: 15.5px; font-variant-numeric: tabular-nums; padding-top: 1px"><span class="en">Talks</span><span class="zh">报告</span></div><div style="flex: 1 1 320px; min-width: 0">In-sensor processing for efficient machine vision<br><span style="color: #5C5E62; font-size: 15px"><span class="en">ECE 2120 Engineering Seminar, The George Washington University, Sep 2025</span><span class="zh">乔治·华盛顿大学 ECE 2120 Engineering Seminar，2025 年 9 月</span></span><div style="height: 8px"></div>Hybrid-domain compute-in-memory: hardware acceleration for machine learning<br><span style="color: #5C5E62; font-size: 15px"><span class="en">ECE 2120 Engineering Seminar, The George Washington University, Oct 2024</span><span class="zh">乔治·华盛顿大学 ECE 2120 Engineering Seminar，2024 年 10 月</span></span></div></div>
+</div>
+</section>
+
+<footer style="margin-top: 8px; padding-top: 20px; border-top: 1px solid #E4E1D9; font-size: 14.5px; color: #5C5E62; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span>© 2026 <span class="en">Yiwen Liang</span><span class="zh">梁译文</span></span>
+<span><span class="en">Last updated December 2026</span><span class="zh">更新于 2026 年 12 月</span></span>
+</footer>
+
+</main>
+</div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('root'), btn = document.getElementById('langbtn');
+  function set(lang) {
+    root.className = 'lang-' + lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (saved === 'zh' || saved === 'en') set(saved);
+  btn.addEventListener('click', function () { set(root.className === 'lang-zh' ? 'en' : 'zh'); });
+})();
+</script>
+</body>
+</html>
